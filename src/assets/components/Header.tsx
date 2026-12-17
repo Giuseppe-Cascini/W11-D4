@@ -11,9 +11,9 @@ const Header = () => {
           
           <Nav className="ms-auto">
             
-            <Nav.Link as={NavLink} to='/'>Notizie</Nav.Link>
+            <Nav.Link as={NavLink} to='/notizie'>Notizie</Nav.Link>
             
-            <Nav.Link as={NavLink} to='/preferiti'>Salvate (0)</Nav.Link>
+            <Nav.Link as={NavLink} to='/salvate'>Salvate (0)</Nav.Link>
             
           </Nav>
         </Container>
